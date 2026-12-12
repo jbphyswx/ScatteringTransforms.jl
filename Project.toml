@@ -3,11 +3,8 @@ uuid = "68b593e8-16bb-4169-afcb-087dab360691"
 version = "0.1.0"
 authors = ["Jordan Benjamin"]
 
-[sources]
-ComputationalBackends = { url = "https://github.com/jbphyswx/ComputationalBackends.jl" }
-FlowGeometries = { url = "https://github.com/jbphyswx/FlowGeometries.jl" }
-FlowTransformBindings = { url = "https://github.com/jbphyswx/FlowTransformBindings.jl.git" }
-SpectralBackends = { url = "https://github.com/jbphyswx/SpectralBackends.jl" }
+[workspace]
+projects = ["test", "docs", "examples", "gpu"]
 
 [deps]
 ComputationalBackends = "5c6e2104-4040-447f-8fc0-66ec2223b019"
@@ -28,6 +25,12 @@ KernelAbstractions = "63c18a36-062a-441e-b654-da1e3ab1ce7c"
 MPI = "da04e1cc-30fd-572f-bb4f-1f8673147195"
 NUFSHT = "e99b67a3-9706-455a-90e2-85b195a33206"
 OhMyThreads = "67456a42-1dca-4109-a031-0a68de7e3ad5"
+
+[sources]
+ComputationalBackends = {rev = "main", url = "https://github.com/jbphyswx/ComputationalBackends.jl"}
+FlowGeometries = {url = "https://github.com/jbphyswx/FlowGeometries.jl"}
+FlowTransformBindings = {rev = "main", url = "https://github.com/jbphyswx/FlowTransformBindings.jl.git"}
+SpectralBackends = {rev = "main", url = "https://github.com/jbphyswx/SpectralBackends.jl"}
 
 [extensions]
 ScatteringTransformsCairoMakieExt = "CairoMakie"
@@ -55,14 +58,10 @@ KernelAbstractions = "0.9, 0.10"
 LinearAlgebra = "1"
 MPI = "0.20"
 NUFSHT = "0.1"
-PrecompileTools = "1"
 OhMyThreads = "0.7, 0.8"
+PrecompileTools = "1"
 SpectralBackends = "0.1"
 julia = "1.11"
 
 [extras]
 FlowGeometries = "0ccd6995-f618-4175-b01e-f437d0cb4974"
-
-[workspace]
-projects = ["test", "docs", "examples", "gpu"]
-
