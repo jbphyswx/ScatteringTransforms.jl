@@ -28,7 +28,7 @@ OhMyThreads = "67456a42-1dca-4109-a031-0a68de7e3ad5"
 
 [sources]
 ComputationalBackends = {rev = "main", url = "https://github.com/jbphyswx/ComputationalBackends.jl"}
-FlowGeometries = {url = "https://github.com/jbphyswx/FlowGeometries.jl"}
+FlowGeometries = {rev = "main", url = "https://github.com/jbphyswx/FlowGeometries.jl"}
 FlowTransformBindings = {rev = "main", url = "https://github.com/jbphyswx/FlowTransformBindings.jl.git"}
 SpectralBackends = {rev = "main", url = "https://github.com/jbphyswx/SpectralBackends.jl"}
 
